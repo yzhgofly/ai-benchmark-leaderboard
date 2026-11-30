@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T07:49:24+00:00",
+  "generatedAt": "2026-11-30T21:09:12+00:00",
   "sources": [
     {
       "name": "Artificial Analysis",
@@ -134,113 +134,113 @@
         },
         {
           "rank": 15,
+          "model": "Step 5",
+          "vendor": "—",
+          "score": 40.0,
+          "date": "2026-11-30"
+        },
+        {
+          "rank": 16,
           "model": "Claude Haiku 5.5 Max",
           "vendor": "Anthropic",
           "score": 37.0,
           "date": "2026-11-30"
         },
         {
-          "rank": 16,
+          "rank": 17,
           "model": "Muse Ember Max",
           "vendor": "—",
           "score": 36.0,
           "date": "2026-11-30"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "model": "Grok 4.7 Xhigh",
           "vendor": "xAI",
           "score": 35.0,
           "date": "2026-11-30"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "model": "Tencent Hy4",
           "vendor": "—",
           "score": 35.0,
           "date": "2026-11-30"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "model": "DeepSeek V4.1 Flash 1017 Max",
           "vendor": "DeepSeek",
           "score": 32.0,
           "date": "2026-11-30"
         },
         {
-          "rank": 20,
+          "rank": 21,
           "model": "GLM-5.3 Max",
           "vendor": "Z.AI",
           "score": 32.0,
           "date": "2026-11-30"
         },
         {
-          "rank": 21,
+          "rank": 22,
           "model": "ERNIE 5.5 Flash Preview",
           "vendor": "Baidu",
           "score": 31.0,
           "date": "2026-11-30"
         },
         {
-          "rank": 22,
+          "rank": 23,
           "model": "Inkling 2 Small",
           "vendor": "—",
           "score": 31.0,
           "date": "2026-11-30"
         },
         {
-          "rank": 23,
+          "rank": 24,
           "model": "MiMo-V2.6-Pro",
           "vendor": "Xiaomi",
           "score": 30.0,
           "date": "2026-11-30"
         },
         {
-          "rank": 24,
+          "rank": 25,
           "model": "Ling 3.1 Flash 1019",
           "vendor": "—",
           "score": 30.0,
           "date": "2026-11-30"
         },
         {
-          "rank": 25,
+          "rank": 26,
           "model": "MiniMax-M3.1-Flash",
           "vendor": "MiniMax",
           "score": 29.0,
           "date": "2026-11-30"
         },
         {
-          "rank": 26,
+          "rank": 27,
           "model": "Step 5 Preview",
           "vendor": "—",
           "score": 29.0,
           "date": "2026-11-30"
         },
         {
-          "rank": 27,
+          "rank": 28,
           "model": "Qwen3.8-Flash-Next",
           "vendor": "Alibaba",
           "score": 28.0,
           "date": "2026-11-30"
         },
         {
-          "rank": 28,
+          "rank": 29,
           "model": "JoyAI-VL-Preview",
           "vendor": "—",
           "score": 28.0,
           "date": "2026-11-30"
         },
         {
-          "rank": 29,
+          "rank": 30,
           "model": "GPT-6 Luna Max",
           "vendor": "OpenAI",
-          "score": 28.0,
-          "date": "2026-11-30"
-        },
-        {
-          "rank": 30,
-          "model": "GLM-5.3-Flash Max",
-          "vendor": "Z.AI",
           "score": 28.0,
           "date": "2026-11-30"
         }
@@ -356,113 +356,113 @@
         },
         {
           "rank": 15,
+          "model": "Step 5",
+          "vendor": "—",
+          "score": 1000000.0,
+          "date": "2026-11-30"
+        },
+        {
+          "rank": 16,
           "model": "Claude Haiku 5.5 Max",
           "vendor": "Anthropic",
           "score": 1000000.0,
           "date": "2026-11-30"
         },
         {
-          "rank": 16,
+          "rank": 17,
           "model": "Muse Ember Max",
           "vendor": "—",
           "score": 1000000.0,
           "date": "2026-11-30"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "model": "Tencent Hy4",
           "vendor": "—",
           "score": 1000000.0,
           "date": "2026-11-30"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "model": "DeepSeek V4.1 Flash 1017 Max",
           "vendor": "DeepSeek",
           "score": 1000000.0,
           "date": "2026-11-30"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "model": "GLM-5.3 Max",
           "vendor": "Z.AI",
           "score": 1000000.0,
           "date": "2026-11-30"
         },
         {
-          "rank": 20,
+          "rank": 21,
           "model": "ERNIE 5.5 Flash Preview",
           "vendor": "Baidu",
           "score": 1000000.0,
           "date": "2026-11-30"
         },
         {
-          "rank": 21,
+          "rank": 22,
           "model": "Inkling 2 Small",
           "vendor": "—",
           "score": 1000000.0,
           "date": "2026-11-30"
         },
         {
-          "rank": 22,
+          "rank": 23,
           "model": "MiMo-V2.6-Pro",
           "vendor": "Xiaomi",
           "score": 1000000.0,
           "date": "2026-11-30"
         },
         {
-          "rank": 23,
+          "rank": 24,
           "model": "Ling 3.1 Flash 1019",
           "vendor": "—",
           "score": 1000000.0,
           "date": "2026-11-30"
         },
         {
-          "rank": 24,
+          "rank": 25,
           "model": "MiniMax-M3.1-Flash",
           "vendor": "MiniMax",
           "score": 1000000.0,
           "date": "2026-11-30"
         },
         {
-          "rank": 25,
+          "rank": 26,
           "model": "Step 5 Preview",
           "vendor": "—",
           "score": 1000000.0,
           "date": "2026-11-30"
         },
         {
-          "rank": 26,
+          "rank": 27,
           "model": "JoyAI-VL-Preview",
           "vendor": "—",
           "score": 1000000.0,
           "date": "2026-11-30"
         },
         {
-          "rank": 27,
+          "rank": 28,
           "model": "GPT-6 Luna Max",
           "vendor": "OpenAI",
           "score": 1000000.0,
           "date": "2026-11-30"
         },
         {
-          "rank": 28,
+          "rank": 29,
           "model": "GLM-5.3-Flash Max",
           "vendor": "Z.AI",
           "score": 1000000.0,
           "date": "2026-11-30"
         },
         {
-          "rank": 29,
+          "rank": 30,
           "model": "MiMo-V2.6-Flash",
           "vendor": "Xiaomi",
-          "score": 1000000.0,
-          "date": "2026-11-30"
-        },
-        {
-          "rank": 30,
-          "model": "Mistral Large 4 High",
-          "vendor": "Mistral",
           "score": 1000000.0,
           "date": "2026-11-30"
         }
