@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T10:11:22+00:00",
+  "generatedAt": "2026-12-04T20:39:19+00:00",
   "sources": [
     {
       "name": "Artificial Analysis",
@@ -113,85 +113,85 @@
         },
         {
           "rank": 12,
+          "model": "MiniMax-M4",
+          "vendor": "MiniMax",
+          "score": 47.0,
+          "date": "2026-12-04"
+        },
+        {
+          "rank": 13,
           "model": "Kimi K3.1 Pro",
           "vendor": "Moonshot AI",
           "score": 47.0,
           "date": "2026-12-04"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "model": "Muse Wonder Max",
           "vendor": "—",
           "score": 44.0,
           "date": "2026-12-04"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "model": "Qwen4 Max",
           "vendor": "Alibaba",
           "score": 43.0,
           "date": "2026-12-04"
         },
         {
-          "rank": 15,
+          "rank": 16,
           "model": "GLM-5.4 Max",
           "vendor": "Z.AI",
           "score": 42.0,
           "date": "2026-12-04"
         },
         {
-          "rank": 16,
+          "rank": 17,
           "model": "Step 5",
           "vendor": "—",
           "score": 40.0,
           "date": "2026-12-04"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "model": "Amazon Ergo",
           "vendor": "—",
           "score": 38.0,
           "date": "2026-12-04"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "model": "Claude Haiku 5.5 Max",
           "vendor": "Anthropic",
           "score": 37.0,
           "date": "2026-12-04"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "model": "Muse Ember Max",
           "vendor": "—",
           "score": 36.0,
           "date": "2026-12-04"
         },
         {
-          "rank": 20,
+          "rank": 21,
           "model": "Grok 4.7 Xhigh",
           "vendor": "xAI",
           "score": 35.0,
           "date": "2026-12-04"
         },
         {
-          "rank": 21,
+          "rank": 22,
           "model": "Tencent Hy4",
           "vendor": "—",
           "score": 35.0,
           "date": "2026-12-04"
         },
         {
-          "rank": 22,
+          "rank": 23,
           "model": "DeepSeek V4.1 Flash 1017 Max",
           "vendor": "DeepSeek",
-          "score": 32.0,
-          "date": "2026-12-04"
-        },
-        {
-          "rank": 23,
-          "model": "GLM-5.3 Max",
-          "vendor": "Z.AI",
           "score": 32.0,
           "date": "2026-12-04"
         },
@@ -342,71 +342,71 @@
         },
         {
           "rank": 13,
+          "model": "MiniMax-M4",
+          "vendor": "MiniMax",
+          "score": 1000000.0,
+          "date": "2026-12-04"
+        },
+        {
+          "rank": 14,
           "model": "Kimi K3.1 Pro",
           "vendor": "Moonshot AI",
           "score": 1000000.0,
           "date": "2026-12-04"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "model": "Muse Wonder Max",
           "vendor": "—",
           "score": 1000000.0,
           "date": "2026-12-04"
         },
         {
-          "rank": 15,
+          "rank": 16,
           "model": "GLM-5.4 Max",
           "vendor": "Z.AI",
           "score": 1000000.0,
           "date": "2026-12-04"
         },
         {
-          "rank": 16,
+          "rank": 17,
           "model": "Step 5",
           "vendor": "—",
           "score": 1000000.0,
           "date": "2026-12-04"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "model": "Amazon Ergo",
           "vendor": "—",
           "score": 1000000.0,
           "date": "2026-12-04"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "model": "Claude Haiku 5.5 Max",
           "vendor": "Anthropic",
           "score": 1000000.0,
           "date": "2026-12-04"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "model": "Muse Ember Max",
           "vendor": "—",
           "score": 1000000.0,
           "date": "2026-12-04"
         },
         {
-          "rank": 20,
+          "rank": 21,
           "model": "Tencent Hy4",
           "vendor": "—",
           "score": 1000000.0,
           "date": "2026-12-04"
         },
         {
-          "rank": 21,
+          "rank": 22,
           "model": "DeepSeek V4.1 Flash 1017 Max",
           "vendor": "DeepSeek",
-          "score": 1000000.0,
-          "date": "2026-12-04"
-        },
-        {
-          "rank": 22,
-          "model": "GLM-5.3 Max",
-          "vendor": "Z.AI",
           "score": 1000000.0,
           "date": "2026-12-04"
         },
