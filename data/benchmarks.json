@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T07:43:59+00:00",
+  "generatedAt": "2026-12-07T21:40:44+00:00",
   "sources": [
     {
       "name": "Artificial Analysis",
@@ -113,7 +113,7 @@
         },
         {
           "rank": 12,
-          "model": "MiniMax-M4",
+          "model": "MiniMax-M4 Max",
           "vendor": "MiniMax",
           "score": 47.0,
           "date": "2026-12-07"
@@ -342,7 +342,7 @@
         },
         {
           "rank": 13,
-          "model": "MiniMax-M4",
+          "model": "MiniMax-M4 Max",
           "vendor": "MiniMax",
           "score": 1000000.0,
           "date": "2026-12-07"
