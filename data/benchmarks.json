@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T05:42:10+00:00",
+  "generatedAt": "2026-12-12T23:55:55+00:00",
   "sources": [
     {
       "name": "Artificial Analysis",
@@ -225,23 +225,23 @@
         },
         {
           "rank": 28,
+          "model": "Nex N3-Flash-Preview max",
+          "vendor": "—",
+          "score": 30.0,
+          "date": "2026-12-12"
+        },
+        {
+          "rank": 29,
           "model": "MiMo-V2.6-Pro",
           "vendor": "Xiaomi",
           "score": 30.0,
           "date": "2026-12-12"
         },
         {
-          "rank": 29,
+          "rank": 30,
           "model": "MiniMax-M3.1-Flash",
           "vendor": "MiniMax",
           "score": 29.0,
-          "date": "2026-12-12"
-        },
-        {
-          "rank": 30,
-          "model": "Qwen3.8-Flash-Next",
-          "vendor": "Alibaba",
-          "score": 28.0,
           "date": "2026-12-12"
         }
       ]
@@ -440,29 +440,29 @@
         },
         {
           "rank": 27,
+          "model": "Nex N3-Flash-Preview max",
+          "vendor": "—",
+          "score": 1000000.0,
+          "date": "2026-12-12"
+        },
+        {
+          "rank": 28,
           "model": "MiMo-V2.6-Pro",
           "vendor": "Xiaomi",
           "score": 1000000.0,
           "date": "2026-12-12"
         },
         {
-          "rank": 28,
+          "rank": 29,
           "model": "MiniMax-M3.1-Flash",
           "vendor": "MiniMax",
           "score": 1000000.0,
           "date": "2026-12-12"
         },
         {
-          "rank": 29,
+          "rank": 30,
           "model": "JoyAI-VL-Preview",
           "vendor": "—",
-          "score": 1000000.0,
-          "date": "2026-12-12"
-        },
-        {
-          "rank": 30,
-          "model": "GPT-6 Luna Max",
-          "vendor": "OpenAI",
           "score": 1000000.0,
           "date": "2026-12-12"
         }
