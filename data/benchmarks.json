@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T14:59:21+00:00",
+  "generatedAt": "2026-12-17T20:26:40+00:00",
   "sources": [
     {
       "name": "Artificial Analysis",
@@ -169,79 +169,79 @@
         },
         {
           "rank": 20,
+          "model": "Mistral 5 Flash Max",
+          "vendor": "Mistral",
+          "score": 40.0,
+          "date": "2026-12-17"
+        },
+        {
+          "rank": 21,
           "model": "Amazon Ergo",
           "vendor": "—",
           "score": 38.0,
           "date": "2026-12-17"
         },
         {
-          "rank": 21,
+          "rank": 22,
           "model": "Claude Haiku 5.5 Max",
           "vendor": "Anthropic",
           "score": 37.0,
           "date": "2026-12-17"
         },
         {
-          "rank": 22,
+          "rank": 23,
+          "model": "Mistral 5 Nano Max",
+          "vendor": "Mistral",
+          "score": 36.0,
+          "date": "2026-12-17"
+        },
+        {
+          "rank": 24,
           "model": "Grok 4.7 Xhigh",
           "vendor": "xAI",
           "score": 35.0,
           "date": "2026-12-17"
         },
         {
-          "rank": 23,
+          "rank": 25,
           "model": "Tencent Hy4",
           "vendor": "—",
           "score": 35.0,
           "date": "2026-12-17"
         },
         {
-          "rank": 24,
+          "rank": 26,
           "model": "Ling 3.2 Flash",
           "vendor": "—",
           "score": 33.0,
           "date": "2026-12-17"
         },
         {
-          "rank": 25,
+          "rank": 27,
           "model": "Beam 2.0 (Pre-RL Checkpoint)",
           "vendor": "—",
           "score": 31.0,
           "date": "2026-12-17"
         },
         {
-          "rank": 26,
+          "rank": 28,
           "model": "ERNIE 5.5 Flash Preview",
           "vendor": "Baidu",
           "score": 31.0,
           "date": "2026-12-17"
         },
         {
-          "rank": 27,
+          "rank": 29,
           "model": "Inkling 2 Small",
           "vendor": "—",
           "score": 31.0,
           "date": "2026-12-17"
         },
         {
-          "rank": 28,
+          "rank": 30,
           "model": "Nex N3-Flash-Preview max",
           "vendor": "—",
           "score": 30.0,
-          "date": "2026-12-17"
-        },
-        {
-          "rank": 29,
-          "model": "MiMo-V2.6-Pro",
-          "vendor": "Xiaomi",
-          "score": 30.0,
-          "date": "2026-12-17"
-        },
-        {
-          "rank": 30,
-          "model": "MiniMax-M3.1-Flash",
-          "vendor": "MiniMax",
-          "score": 29.0,
           "date": "2026-12-17"
         }
       ]
@@ -391,78 +391,78 @@
         },
         {
           "rank": 20,
+          "model": "Mistral 5 Flash Max",
+          "vendor": "Mistral",
+          "score": 1000000.0,
+          "date": "2026-12-17"
+        },
+        {
+          "rank": 21,
           "model": "Amazon Ergo",
           "vendor": "—",
           "score": 1000000.0,
           "date": "2026-12-17"
         },
         {
-          "rank": 21,
+          "rank": 22,
           "model": "Claude Haiku 5.5 Max",
           "vendor": "Anthropic",
           "score": 1000000.0,
           "date": "2026-12-17"
         },
         {
-          "rank": 22,
+          "rank": 23,
+          "model": "Mistral 5 Nano Max",
+          "vendor": "Mistral",
+          "score": 1000000.0,
+          "date": "2026-12-17"
+        },
+        {
+          "rank": 24,
           "model": "Tencent Hy4",
           "vendor": "—",
           "score": 1000000.0,
           "date": "2026-12-17"
         },
         {
-          "rank": 23,
+          "rank": 25,
           "model": "Ling 3.2 Flash",
           "vendor": "—",
           "score": 1000000.0,
           "date": "2026-12-17"
         },
         {
-          "rank": 24,
+          "rank": 26,
           "model": "Beam 2.0 (Pre-RL Checkpoint)",
           "vendor": "—",
           "score": 1000000.0,
           "date": "2026-12-17"
         },
         {
-          "rank": 25,
+          "rank": 27,
           "model": "ERNIE 5.5 Flash Preview",
           "vendor": "Baidu",
           "score": 1000000.0,
           "date": "2026-12-17"
         },
         {
-          "rank": 26,
+          "rank": 28,
           "model": "Inkling 2 Small",
           "vendor": "—",
           "score": 1000000.0,
           "date": "2026-12-17"
         },
         {
-          "rank": 27,
+          "rank": 29,
           "model": "Nex N3-Flash-Preview max",
           "vendor": "—",
           "score": 1000000.0,
           "date": "2026-12-17"
         },
         {
-          "rank": 28,
+          "rank": 30,
           "model": "MiMo-V2.6-Pro",
           "vendor": "Xiaomi",
-          "score": 1000000.0,
-          "date": "2026-12-17"
-        },
-        {
-          "rank": 29,
-          "model": "MiniMax-M3.1-Flash",
-          "vendor": "MiniMax",
-          "score": 1000000.0,
-          "date": "2026-12-17"
-        },
-        {
-          "rank": 30,
-          "model": "JoyAI-VL-Preview",
-          "vendor": "—",
           "score": 1000000.0,
           "date": "2026-12-17"
         }
