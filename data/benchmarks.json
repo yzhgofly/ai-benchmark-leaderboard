@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T00:08:12+00:00",
+  "generatedAt": "2026-12-24T11:19:12+00:00",
   "sources": [
     {
       "name": "Artificial Analysis",
@@ -57,15 +57,15 @@
         },
         {
           "rank": 4,
-          "model": "Claude Sonnet 5.6 Max, Default Fallback",
-          "vendor": "Anthropic",
+          "model": "Gemini 4 Neon Xhigh",
+          "vendor": "Google",
           "score": 59.0,
           "date": "2026-12-24"
         },
         {
           "rank": 5,
-          "model": "Gemini 4 Neon Xhigh",
-          "vendor": "Google",
+          "model": "Claude Sonnet 5.6 Max, Default Fallback",
+          "vendor": "Anthropic",
           "score": 59.0,
           "date": "2026-12-24"
         },
@@ -94,7 +94,7 @@
           "rank": 9,
           "model": "Gemini 4 Hydrogen Xhigh",
           "vendor": "Google",
-          "score": 50.0,
+          "score": 51.0,
           "date": "2026-12-24"
         },
         {
@@ -113,22 +113,22 @@
         },
         {
           "rank": 12,
-          "model": "Kimi K3.1 Pro Max",
+          "model": "Kimi K3.2 Flash Max",
           "vendor": "Moonshot AI",
-          "score": 43.0,
+          "score": 44.0,
           "date": "2026-12-24"
         },
         {
           "rank": 13,
-          "model": "Kimi K3.2 Flash Max",
-          "vendor": "Moonshot AI",
+          "model": "MiniMax-M4 Max",
+          "vendor": "MiniMax",
           "score": 43.0,
           "date": "2026-12-24"
         },
         {
           "rank": 14,
-          "model": "MiniMax-M4 Max",
-          "vendor": "MiniMax",
+          "model": "Kimi K3.1 Pro Max",
+          "vendor": "Moonshot AI",
           "score": 43.0,
           "date": "2026-12-24"
         },
@@ -141,36 +141,36 @@
         },
         {
           "rank": 16,
+          "model": "DeepSeek V4.1 Flash 1214 Max",
+          "vendor": "DeepSeek",
+          "score": 40.0,
+          "date": "2026-12-24"
+        },
+        {
+          "rank": 17,
           "model": "Qwen4 Max",
           "vendor": "Alibaba",
           "score": 39.0,
           "date": "2026-12-24"
         },
         {
-          "rank": 17,
-          "model": "DeepSeek V4.1 Flash 1214 Max",
-          "vendor": "DeepSeek",
+          "rank": 18,
+          "model": "SubQ Savant 1.5",
+          "vendor": "—",
           "score": 38.0,
           "date": "2026-12-24"
         },
         {
-          "rank": 18,
-          "model": "SubQ Savant 1.5",
-          "vendor": "—",
-          "score": 37.0,
-          "date": "2026-12-24"
-        },
-        {
           "rank": 19,
-          "model": "GLM-5.4 Max",
-          "vendor": "Z.AI",
+          "model": "Muse Ember 1.1 Max",
+          "vendor": "—",
           "score": 37.0,
           "date": "2026-12-24"
         },
         {
           "rank": 20,
-          "model": "Muse Ember 1.1 Max",
-          "vendor": "—",
+          "model": "GLM-5.4 Max",
+          "vendor": "Z.AI",
           "score": 37.0,
           "date": "2026-12-24"
         },
@@ -185,7 +185,7 @@
           "rank": 22,
           "model": "Step 5",
           "vendor": "—",
-          "score": 36.0,
+          "score": 37.0,
           "date": "2026-12-24"
         },
         {
@@ -197,15 +197,15 @@
         },
         {
           "rank": 24,
-          "model": "Claude Haiku 5.5 Max",
-          "vendor": "Anthropic",
+          "model": "Grok 4.7 Xhigh",
+          "vendor": "xAI",
           "score": 34.0,
           "date": "2026-12-24"
         },
         {
           "rank": 25,
-          "model": "Grok 4.7 Xhigh",
-          "vendor": "xAI",
+          "model": "Claude Haiku 5.5 Max",
+          "vendor": "Anthropic",
           "score": 34.0,
           "date": "2026-12-24"
         },
@@ -213,7 +213,7 @@
           "rank": 26,
           "model": "Mistral 5 Nano Max",
           "vendor": "Mistral",
-          "score": 33.0,
+          "score": 34.0,
           "date": "2026-12-24"
         },
         {
@@ -234,7 +234,7 @@
           "rank": 29,
           "model": "Ling 3.2 Flash",
           "vendor": "—",
-          "score": 29.0,
+          "score": 30.0,
           "date": "2026-12-24"
         },
         {
@@ -293,15 +293,15 @@
         },
         {
           "rank": 6,
-          "model": "Claude Sonnet 5.6 Max, Default Fallback",
-          "vendor": "Anthropic",
+          "model": "Gemini 4 Neon Xhigh",
+          "vendor": "Google",
           "score": 1000000.0,
           "date": "2026-12-24"
         },
         {
           "rank": 7,
-          "model": "Gemini 4 Neon Xhigh",
-          "vendor": "Google",
+          "model": "Claude Sonnet 5.6 Max, Default Fallback",
+          "vendor": "Anthropic",
           "score": 1000000.0,
           "date": "2026-12-24"
         },
@@ -349,22 +349,22 @@
         },
         {
           "rank": 14,
-          "model": "Kimi K3.1 Pro Max",
-          "vendor": "Moonshot AI",
-          "score": 1000000.0,
-          "date": "2026-12-24"
-        },
-        {
-          "rank": 15,
           "model": "Kimi K3.2 Flash Max",
           "vendor": "Moonshot AI",
           "score": 1000000.0,
           "date": "2026-12-24"
         },
         {
-          "rank": 16,
+          "rank": 15,
           "model": "MiniMax-M4 Max",
           "vendor": "MiniMax",
+          "score": 1000000.0,
+          "date": "2026-12-24"
+        },
+        {
+          "rank": 16,
+          "model": "Kimi K3.1 Pro Max",
+          "vendor": "Moonshot AI",
           "score": 1000000.0,
           "date": "2026-12-24"
         },
@@ -384,15 +384,15 @@
         },
         {
           "rank": 19,
-          "model": "GLM-5.4 Max",
-          "vendor": "Z.AI",
+          "model": "Muse Ember 1.1 Max",
+          "vendor": "—",
           "score": 1000000.0,
           "date": "2026-12-24"
         },
         {
           "rank": 20,
-          "model": "Muse Ember 1.1 Max",
-          "vendor": "—",
+          "model": "GLM-5.4 Max",
+          "vendor": "Z.AI",
           "score": 1000000.0,
           "date": "2026-12-24"
         },
