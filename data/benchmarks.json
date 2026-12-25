@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T18:36:49+00:00",
+  "generatedAt": "2026-12-25T00:01:17+00:00",
   "sources": [
     {
       "name": "Artificial Analysis",
@@ -32,217 +32,217 @@
       "description": "AA 综合智力指数，融合 MMLU-Pro、GPQA Diamond、HumanEval、AIME、SciCode 等。",
       "source": "Artificial Analysis",
       "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
-      "updatedAt": "2026-12-24",
+      "updatedAt": "2026-12-25",
       "entries": [
         {
           "rank": 1,
           "model": "Claude Opus 5.6 Max, Default Fallback",
           "vendor": "Anthropic",
           "score": 65.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 2,
           "model": "Claude Fable 5.2 Max, Default Fallback",
           "vendor": "Anthropic",
           "score": 62.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 3,
           "model": "GPT-6.3 Astra Max",
           "vendor": "OpenAI",
           "score": 61.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 4,
           "model": "Gemini 4 Neon Xhigh",
           "vendor": "Google",
           "score": 59.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 5,
           "model": "Claude Sonnet 5.6 Max, Default Fallback",
           "vendor": "Anthropic",
           "score": 59.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 6,
           "model": "Gemini 4 Carbon High",
           "vendor": "Google",
           "score": 55.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 7,
           "model": "Gemini Helium Xhigh",
           "vendor": "Google",
           "score": 55.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 8,
           "model": "GPT-6.2 Sol Max",
           "vendor": "OpenAI",
           "score": 54.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 9,
           "model": "Gemini 4 Hydrogen Xhigh",
           "vendor": "Google",
           "score": 51.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 10,
           "model": "GPT-6.1 Terra Max",
           "vendor": "OpenAI",
           "score": 47.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 11,
           "model": "Muse Wonder Full Max",
           "vendor": "—",
           "score": 46.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 12,
           "model": "Kimi K3.2 Flash Max",
           "vendor": "Moonshot AI",
           "score": 44.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 13,
           "model": "MiniMax-M4 Max",
           "vendor": "MiniMax",
           "score": 43.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 14,
           "model": "Kimi K3.1 Pro Max",
           "vendor": "Moonshot AI",
           "score": 43.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 15,
           "model": "Muse Wonder Max",
           "vendor": "—",
           "score": 40.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 16,
           "model": "DeepSeek V4.1 Flash 1214 Max",
           "vendor": "DeepSeek",
           "score": 40.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 17,
           "model": "Qwen4 Max",
           "vendor": "Alibaba",
           "score": 39.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 18,
           "model": "SubQ Savant 1.5",
           "vendor": "—",
           "score": 38.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 19,
           "model": "Muse Ember 1.1 Max",
           "vendor": "—",
           "score": 37.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 20,
           "model": "GLM-5.4 Max",
           "vendor": "Z.AI",
           "score": 37.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 21,
           "model": "Mistral 5 Flash Max",
           "vendor": "Mistral",
           "score": 37.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 22,
           "model": "Step 5",
           "vendor": "—",
           "score": 37.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 23,
           "model": "Amazon Ergo",
           "vendor": "—",
           "score": 35.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 24,
           "model": "Grok 4.7 Xhigh",
           "vendor": "xAI",
           "score": 34.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 25,
           "model": "Claude Haiku 5.5 Max",
           "vendor": "Anthropic",
           "score": 34.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 26,
           "model": "Mistral 5 Nano Max",
           "vendor": "Mistral",
           "score": 34.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 27,
           "model": "Tencent Hy4",
           "vendor": "—",
           "score": 32.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 28,
           "model": "Muse Glimmer 1.5 Xhigh",
           "vendor": "—",
           "score": 31.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 29,
           "model": "Ling 3.2 Flash",
           "vendor": "—",
           "score": 30.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 30,
           "model": "ERNIE 5.5 Flash Preview",
           "vendor": "Baidu",
           "score": 29.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         }
       ]
     },
@@ -254,217 +254,217 @@
       "description": "AA 上下文窗口（最大输入 token 数），数值越大支持的上下文越长。",
       "source": "Artificial Analysis",
       "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
-      "updatedAt": "2026-12-24",
+      "updatedAt": "2026-12-25",
       "entries": [
         {
           "rank": 1,
           "model": "Llama 4 Scout",
           "vendor": "Meta",
           "score": 10000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 2,
           "model": "SubQ Savant 1.5",
           "vendor": "—",
           "score": 4000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 3,
           "model": "Claude Opus 5.6 Max, Default Fallback",
           "vendor": "Anthropic",
           "score": 1000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 4,
           "model": "Claude Fable 5.2 Max, Default Fallback",
           "vendor": "Anthropic",
           "score": 1000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 5,
           "model": "GPT-6.3 Astra Max",
           "vendor": "OpenAI",
           "score": 1000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 6,
           "model": "Gemini 4 Neon Xhigh",
           "vendor": "Google",
           "score": 1000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 7,
           "model": "Claude Sonnet 5.6 Max, Default Fallback",
           "vendor": "Anthropic",
           "score": 1000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 8,
           "model": "Gemini 4 Carbon High",
           "vendor": "Google",
           "score": 1000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 9,
           "model": "Gemini Helium Xhigh",
           "vendor": "Google",
           "score": 1000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 10,
           "model": "GPT-6.2 Sol Max",
           "vendor": "OpenAI",
           "score": 1000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 11,
           "model": "Gemini 4 Hydrogen Xhigh",
           "vendor": "Google",
           "score": 1000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 12,
           "model": "GPT-6.1 Terra Max",
           "vendor": "OpenAI",
           "score": 1000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 13,
           "model": "Muse Wonder Full Max",
           "vendor": "—",
           "score": 1000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 14,
           "model": "Kimi K3.2 Flash Max",
           "vendor": "Moonshot AI",
           "score": 1000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 15,
           "model": "MiniMax-M4 Max",
           "vendor": "MiniMax",
           "score": 1000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 16,
           "model": "Kimi K3.1 Pro Max",
           "vendor": "Moonshot AI",
           "score": 1000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 17,
           "model": "Muse Wonder Max",
           "vendor": "—",
           "score": 1000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 18,
           "model": "DeepSeek V4.1 Flash 1214 Max",
           "vendor": "DeepSeek",
           "score": 1000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 19,
           "model": "Muse Ember 1.1 Max",
           "vendor": "—",
           "score": 1000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 20,
           "model": "GLM-5.4 Max",
           "vendor": "Z.AI",
           "score": 1000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 21,
           "model": "Mistral 5 Flash Max",
           "vendor": "Mistral",
           "score": 1000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 22,
           "model": "Step 5",
           "vendor": "—",
           "score": 1000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 23,
           "model": "Amazon Ergo",
           "vendor": "—",
           "score": 1000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 24,
           "model": "Claude Haiku 5.5 Max",
           "vendor": "Anthropic",
           "score": 1000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 25,
           "model": "Mistral 5 Nano Max",
           "vendor": "Mistral",
           "score": 1000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 26,
           "model": "Tencent Hy4",
           "vendor": "—",
           "score": 1000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 27,
           "model": "Muse Glimmer 1.5 Xhigh",
           "vendor": "—",
           "score": 1000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 28,
           "model": "Ling 3.2 Flash",
           "vendor": "—",
           "score": 1000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 29,
           "model": "ERNIE 5.5 Flash Preview",
           "vendor": "Baidu",
           "score": 1000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "rank": 30,
           "model": "Inkling 2 Small",
           "vendor": "—",
           "score": 1000000.0,
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         }
       ]
     },
