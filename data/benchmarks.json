@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:26:03+00:00",
+  "generatedAt": "2026-12-25T18:37:37+00:00",
   "sources": [
     {
       "name": "Artificial Analysis",
@@ -134,114 +134,114 @@
         },
         {
           "rank": 15,
+          "model": "Ling 3.3 Flash",
+          "vendor": "—",
+          "score": 41.0,
+          "date": "2026-12-25"
+        },
+        {
+          "rank": 16,
           "model": "Muse Wonder Max",
           "vendor": "—",
           "score": 40.0,
           "date": "2026-12-25"
         },
         {
-          "rank": 16,
+          "rank": 17,
           "model": "DeepSeek V4.1 Flash 1214 Max",
           "vendor": "DeepSeek",
           "score": 40.0,
           "date": "2026-12-25"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "model": "Qwen4 Max",
           "vendor": "Alibaba",
           "score": 39.0,
           "date": "2026-12-25"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "model": "SubQ Savant 1.5",
           "vendor": "—",
           "score": 38.0,
           "date": "2026-12-25"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "model": "Muse Ember 1.1 Max",
           "vendor": "—",
           "score": 37.0,
           "date": "2026-12-25"
         },
         {
-          "rank": 20,
+          "rank": 21,
           "model": "GLM-5.4 Max",
           "vendor": "Z.AI",
           "score": 37.0,
           "date": "2026-12-25"
         },
         {
-          "rank": 21,
+          "rank": 22,
           "model": "Mistral 5 Flash Max",
           "vendor": "Mistral",
           "score": 37.0,
           "date": "2026-12-25"
         },
         {
-          "rank": 22,
+          "rank": 23,
           "model": "Step 5",
           "vendor": "—",
           "score": 37.0,
           "date": "2026-12-25"
         },
         {
-          "rank": 23,
+          "rank": 24,
           "model": "Amazon Ergo",
           "vendor": "—",
           "score": 35.0,
           "date": "2026-12-25"
         },
         {
-          "rank": 24,
+          "rank": 25,
           "model": "Grok 4.7 Xhigh",
           "vendor": "xAI",
           "score": 34.0,
           "date": "2026-12-25"
         },
         {
-          "rank": 25,
+          "rank": 26,
           "model": "Claude Haiku 5.5 Max",
           "vendor": "Anthropic",
           "score": 34.0,
           "date": "2026-12-25"
         },
         {
-          "rank": 26,
+          "rank": 27,
           "model": "Mistral 5 Nano Max",
           "vendor": "Mistral",
           "score": 34.0,
           "date": "2026-12-25"
         },
         {
-          "rank": 27,
+          "rank": 28,
           "model": "Tencent Hy4",
           "vendor": "—",
           "score": 32.0,
           "date": "2026-12-25"
         },
         {
-          "rank": 28,
+          "rank": 29,
           "model": "Muse Glimmer 1.5 Xhigh",
           "vendor": "—",
           "score": 31.0,
           "date": "2026-12-25"
         },
         {
-          "rank": 29,
+          "rank": 30,
           "model": "Ling 3.2 Flash",
           "vendor": "—",
           "score": 30.0,
-          "date": "2026-12-25"
-        },
-        {
-          "rank": 30,
-          "model": "ERNIE 5.5 Flash Preview",
-          "vendor": "Baidu",
-          "score": 29.0,
           "date": "2026-12-25"
         }
       ]
@@ -370,99 +370,99 @@
         },
         {
           "rank": 17,
-          "model": "Muse Wonder Max",
+          "model": "Ling 3.3 Flash",
           "vendor": "—",
           "score": 1000000.0,
           "date": "2026-12-25"
         },
         {
           "rank": 18,
+          "model": "Muse Wonder Max",
+          "vendor": "—",
+          "score": 1000000.0,
+          "date": "2026-12-25"
+        },
+        {
+          "rank": 19,
           "model": "DeepSeek V4.1 Flash 1214 Max",
           "vendor": "DeepSeek",
           "score": 1000000.0,
           "date": "2026-12-25"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "model": "Muse Ember 1.1 Max",
           "vendor": "—",
           "score": 1000000.0,
           "date": "2026-12-25"
         },
         {
-          "rank": 20,
+          "rank": 21,
           "model": "GLM-5.4 Max",
           "vendor": "Z.AI",
           "score": 1000000.0,
           "date": "2026-12-25"
         },
         {
-          "rank": 21,
+          "rank": 22,
           "model": "Mistral 5 Flash Max",
           "vendor": "Mistral",
           "score": 1000000.0,
           "date": "2026-12-25"
         },
         {
-          "rank": 22,
+          "rank": 23,
           "model": "Step 5",
           "vendor": "—",
           "score": 1000000.0,
           "date": "2026-12-25"
         },
         {
-          "rank": 23,
+          "rank": 24,
           "model": "Amazon Ergo",
           "vendor": "—",
           "score": 1000000.0,
           "date": "2026-12-25"
         },
         {
-          "rank": 24,
+          "rank": 25,
           "model": "Claude Haiku 5.5 Max",
           "vendor": "Anthropic",
           "score": 1000000.0,
           "date": "2026-12-25"
         },
         {
-          "rank": 25,
+          "rank": 26,
           "model": "Mistral 5 Nano Max",
           "vendor": "Mistral",
           "score": 1000000.0,
           "date": "2026-12-25"
         },
         {
-          "rank": 26,
+          "rank": 27,
           "model": "Tencent Hy4",
           "vendor": "—",
           "score": 1000000.0,
           "date": "2026-12-25"
         },
         {
-          "rank": 27,
+          "rank": 28,
           "model": "Muse Glimmer 1.5 Xhigh",
           "vendor": "—",
           "score": 1000000.0,
           "date": "2026-12-25"
         },
         {
-          "rank": 28,
+          "rank": 29,
           "model": "Ling 3.2 Flash",
           "vendor": "—",
           "score": 1000000.0,
           "date": "2026-12-25"
         },
         {
-          "rank": 29,
+          "rank": 30,
           "model": "ERNIE 5.5 Flash Preview",
           "vendor": "Baidu",
-          "score": 1000000.0,
-          "date": "2026-12-25"
-        },
-        {
-          "rank": 30,
-          "model": "Inkling 2 Small",
-          "vendor": "—",
           "score": 1000000.0,
           "date": "2026-12-25"
         }
